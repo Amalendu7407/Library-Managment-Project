@@ -193,35 +193,40 @@
     #toast.warn  { border-left-color: var(--amber); }
  
     /* ── Custom Select ── */
+
     .custom-select-wrap { position: relative; }
     .custom-select-wrap select {
-      appearance: none; -webkit-appearance: none; -moz-appearance: none;
-      width: 100%;
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 8px;
-      padding: 10px 40px 10px 14px;
-      color: var(--paper);
-      font-size: 0.875rem;
-      font-family: 'Inter', sans-serif;
-      outline: none;
-      cursor: pointer;
-      transition: border-color 0.15s, background 0.15s;
+    appearance: none; -webkit-appearance: none; -moz-appearance: none;
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 8px;
+    padding: 10px 40px 10px 14px;
+    color: var(--paper);
+    font-size: 0.875rem;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
     }
     .custom-select-wrap select:focus { border-color: var(--amber); background: rgba(255,255,255,0.08); }
     .custom-select-wrap select:hover { border-color: rgba(255,255,255,0.25); }
     .custom-select-wrap .select-arrow {
-      position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
-      pointer-events: none; color: var(--muted);
-      transition: color 0.15s;
+    position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+    pointer-events: none; color: var(--muted);
+    transition: color 0.15s;
     }
     .custom-select-wrap select:focus ~ .select-arrow { color: var(--amber); }
     .custom-select-wrap select option {
-      background: #1a2340;
-      color: var(--paper);
-      padding: 8px 14px;
+    background: #1a2340;
+    color: var(--paper);
+    padding: 8px 14px;
     }
     .custom-select-wrap select option:checked { background: rgba(245,166,35,0.2); }
+    .custom-select-wrap select.form-input {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    }
  
     /* ── Empty state ── */
     .empty-state {
